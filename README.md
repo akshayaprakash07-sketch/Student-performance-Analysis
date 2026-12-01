@@ -28,4 +28,11 @@ This project explores student academic performance using Python. It focuses on a
 - No missing values or duplicate records were found.
 - The average grade was highest in the first assessment period (G1).
 - GP school had a higher average final grade than MS school.
-- Male students
+- Male students had a slightly higher average final grade than female students in this dataset.
+- The scatter plot showed a positive relationship between first-period and final grades.
+
+## Conclusion
+The analysis helped identify patterns in student academic performance. Using Pandas, NumPy and Matplotlib, the project demonstrated how Python can be used to explore, analyze and visualize real-world datasets.
+
+## Project Status
+Completed as part of a Data Science internship task.
